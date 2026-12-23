@@ -56,3 +56,5 @@ economic-impact-of-software-report.pdf
 - **Carbon Footprint:** The production, use, and disposal of digital devices, together with the operation of networks and data centers, contribute to greenhouse gas emissions.
 
 *Source: Vincent Loiseau, SoKube, "Software Environmental Impact" (September 3, 2024).*
+
+**In conclusion** Software has a significant impact on society, the economy, and the environment. It improves communication, education, productivity, and economic growth, but also creates challenges such as privacy risks, job displacement, energy consumption, and electronic waste. Therefore, software should be developed and used responsibly to maximize its benefits while minimizing its negative effects.
