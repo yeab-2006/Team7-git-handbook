@@ -38,3 +38,5 @@ According to ACM and IEEE, there are eight major principles:
 Code of Ethics and Professional Conduct guides software engineers to act honestly, responsibly, and professionally. It helps protect users, improve software quality, and maintain public trust.
 
 Remember for exams: The eight principles are Public Interest, Client and Employer, Product, Judgment, Management, Profession, Colleagues, and Self.
+
+Code of Ethics and Professional Conduct is essential in software engineering because it guides engineers to act honestly, responsibly, and professionally.
