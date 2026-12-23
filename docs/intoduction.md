@@ -1,3 +1,5 @@
+yabsira minwagaw id: ets 1700/18
+
 Evolution of Software Engineering
 Software engineering has evolved from being considered an art to becoming a recognized engineering discipline. In the early days of computing, software development was primarily done by individuals or small teams who wrote code based on their own experiences and knowledge. This approach was often referred to as "hacking" or "programming by intuition." As the field of computing grew, it became apparent that this approach was not sustainable and that a more structured and systematic approach was needed.
 
