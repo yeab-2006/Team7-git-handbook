@@ -2,7 +2,7 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## wintana mengsteab - contributor - ETS 1691/18
+## Team Members
 
 Tsion Belay - contributor - ETS 1664/18
 
