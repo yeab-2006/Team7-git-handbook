@@ -2,7 +2,7 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## Tsion Mebratu - Contributor
+ Tsion Mebratu - Contributor
 
 
 | No. | Name | ID | Role |
