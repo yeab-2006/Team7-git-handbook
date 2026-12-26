@@ -4,8 +4,6 @@ This repository contains our group project for the Introduction to Software Engi
 
 ## wintana mengsteab - contributor - ETS 1691/18
 
-Tsion Belay - contributor - ETS 1664/18
-
 | No. | Name | ID | Role |
 |---|---|---|---|
 | 1 | Tsion Belay | ETS 1664/18 | Collaborator |
