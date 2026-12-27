@@ -2,7 +2,7 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## Team  Members
+## Team  Members:Member A,Member B, Wada Debere
 
 
 | No. | Name | ID | Role |
