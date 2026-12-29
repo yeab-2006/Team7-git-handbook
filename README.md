@@ -2,9 +2,7 @@
 
 This repository contains our group project for the Introduction to Software Engineering course.
 
-## Tsion Belay  - contributor 
-
-
+## Team  Members
 
 | No. | Name | ID | Role |
 |---|---|---|---|
