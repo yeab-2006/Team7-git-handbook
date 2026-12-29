@@ -4,7 +4,6 @@ This repository contains our group project for the Introduction to Software Engi
 
 ## Team  Members
 
-
 | No. | Name | ID | Role |
 |---|---|---|---|
 | 1 | Tsion Belay | ETS 1664/18 | Collaborator |
